@@ -1,0 +1,12 @@
+[versions]
+hexagonal-architecture-core = "1.0.0"
+hexagonal-architecture-test = "1.0.0"
+
+archunit-version = "1.4.0"
+junit-version = "5.11.4"
+assertj-version = "3.27.3"
+
+[libraries]
+archunit-junit5 = { group = "com.tngtech.archunit", name = "archunit-junit5", version.ref = "archunit-version" }
+junit-jupiter = { group = "org.junit.jupiter", name = "junit-jupiter", version.ref = "junit-version" }
+assertj-core = { group = "org.assertj", name = "assertj-core", version.ref = "assertj-version" }
